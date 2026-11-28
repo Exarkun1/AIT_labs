@@ -2,3 +2,5 @@
 ## Студент Казаков Павел Алексеевич группы 6231-010402D
 ### [Лабораторная работа №1](lab1_resolution_increase.ipynb)
 ### [Лабораторная работа №2](lab2_map_generation.ipynb)
+### [Лабораторная работа №3](lab3_text_generation.ipynb)
+### [Лабораторная работа №4](lab4_anomaly_detection.ipynb)
